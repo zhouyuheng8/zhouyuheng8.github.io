@@ -1,0 +1,21 @@
+# Local working files and interview materials
+/temp/
+.workbuddy/
+interview-prep.html
+
+# Private copies, translations and local previews
+private/
+portfolio-private/
+private-*/
+*.private.*
+*.local.*
+private.html
+index-cn.html
+index-zh.html
+index.zh-CN.html
+*.bundle
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
